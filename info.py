@@ -138,7 +138,7 @@ def _duration(name, default):
     return int(match[1]) * {'m': 60, 'h': 60, 'd': 60}[match[2][0]]
 
 
-VERIFY_TIME = _duration('VERIFY_TIME', '30Min')  # in seconds
+VERIFY_TIME = _duration('VERIFY_TIME', '1hour')  # in seconds
 
 
 # Shortlink Info
