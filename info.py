@@ -100,7 +100,7 @@ PUBLIC_FILE_CHANNEL = environ.get('PUBLIC_FILE_CHANNEL', '-1006090906142') # Pub
 # Links
 FILE_PREFIX = environ.get('FILE_PREFIX', '@Moviesda_LinkZz ')
 GROUP_LINK = environ.get('GROUP_LINK', 'https://t.me/Moviesda_search_group_HD')
-UPDATES_CHANNEL_LINK = environ.get('UPDATES_CHANNEL_LINK', 'https://t.me/+-quOgWE6rx01NWE1')
+UPDATES_CHANNEL_LINK = environ.get('UPDATES_CHANNEL_LINK', 'https://t.me/+V-f7I5ehuzljMzdl')
 SUPPORT_CHAT = environ.get('SUPPORT_CHAT', 'https://t.me/+BZC7rsxopU85MzBl') # Support Chat Link Without https:// or @
 OWNER_LINK = environ.get('OWNER_LINK', 'https://t.me/MoviesdaXAdminBot')
 
@@ -111,7 +111,7 @@ RESULT_BUTTONS = _flag('RESULT_BUTTONS', True)
 USE_10_BUTTONS = _flag('USE_10_BUTTONS', True)
 SHOW_TUTORIAL_BUTTON = _flag('SHOW_TUTORIAL_BUTTON', True)
 TMDB = _flag('TMDB')
-TMDB_API_KEY = environ.get('TMDB_API_KEY', '').strip()
+TMDB_API_KEY = environ.get('TMDB_API_KEY', 'https://www.themoviedb.org/settings/api').strip()
 AUTO_FILTER = _flag('AUTO_FILTER', True)
 AUTO_DELETE = _flag('AUTO_DELETE', True)
 LONG_TMDB_DESCRIPTION = _flag("LONG_TMDB_DESCRIPTION")
